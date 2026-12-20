@@ -1,0 +1,21 @@
+LA1B NOTES – My development environment
+
+Name / class: EISHAMY BASYIRAH / DIT2C
+
+1. Software and its purpose
+VS Code: Write and edit code.
+Live Server (extension): Preview web pages.
+Browser + DevTools: Inspect and debug web pages.
+Bootstrap CSS + JS: Style web pages and add interactive features.
+Bootstrap Icons: Display icons.
+
+2. Double-click vs Live Server
+Double-click address: file:///
+Live Server address: http://127.0.0.1:5500/index.html
+Reloads by itself: Live Server.
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked: Plain without Bootstrap styling.
+Local css/bootstrap.min.css, my page looked: Not tested.
+One good point of a CDN: No need to download files.
+One good point of a local copy: Works without internet.LA1B NOTES – My development environment
