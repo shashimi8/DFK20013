@@ -1,0 +1,16 @@
+LA1C RESULTS - Plain HTML vs Bootstrap
+Name / class: [EISHAMY BASYIRAH] / DIT2C
+
+Part | What changed with Bootstrap | Classes that did it
+
+Buttons | Coloured and rounded buttons | btn, btn-primary, btn-outline-secondary, btn-success
+Card | Neater image and content layout | card, card-img-top, card-body
+Table | Striped rows and hover effect | table, table-striped, table-hover
+Grid | Responsive column layout | row, col
+Navbar | Collapsible navigation menu | navbar, navbar-expand-lg, navbar-toggler
+Alert | Coloured and dismissible notice | alert, alert-dismissible, btn-close
+Modal | Interactive pop-up window | modal, modal-dialog, modal-content
+
+At phone width (375 px):
+- Plain blocks: Basic layout with limited responsiveness.
+- Bootstrap blocks: Adjust to the screen si…
