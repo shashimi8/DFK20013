@@ -1,0 +1,73 @@
+/* External CSS - Info JTMK */
+
+:root {
+    --jtmk-biru: #0d6efd;
+    --jtmk-biru-2: #084298;
+    --jtmk-hijau: #198754;
+}
+
+/* 1. Element selector */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 2. Group selector */
+h1,
+h2 {
+    letter-spacing: -0.5px;
+}
+
+/* 3. Class selector */
+.hero {
+    background: linear-gradient(135deg, var(--jtmk-biru), var(--jtmk-biru-2) 60%, var(--jtmk-hijau));
+}
+
+.stat {
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.icon-box {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    display: inline-grid;
+    place-items: center;
+    font-size: 1.5rem;
+}
+
+/* ID selector */
+#hubungi {
+    scroll-margin-top: 80px;
+}
+
+/* Descendant selector */
+footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Pseudo-class selector *
+footer a:hover {
+    color: #fff;
+}
+
+.card-lift {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12) !important;
+}
+
+/* 7. Attribute selector */
+a[href^="tel:"] {
+    white-space: nowrap;
+}
+
+/* Navbar colour */
+.navbar.bg-primary {
+    background-color: var(--jtmk-biru) !important;
+}
